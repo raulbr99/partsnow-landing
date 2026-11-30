@@ -346,7 +346,7 @@ export function LandingPage({
               <h3>Already know the part?</h3>
               <p>Browse the full catalogue — 50,000+ new and OEM parts, shipped nationwide with free local pickup in Knoxville.</p>
             </div>
-            <a className="btn-catalogue-light" href="https://partsnow.ai" target="_blank" rel="noopener">
+            <a className="btn-catalogue-light" href="https://shop.partsnow.ai" target="_blank" rel="noopener">
               Browse the catalogue
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
             </a>
