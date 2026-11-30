@@ -227,7 +227,7 @@ export default async function GuidePage({ params }: PageProps) {
             <p className="text-[11px] text-muted mt-1 mb-3">Real products from the PartsNow catalog. Confirm fitment with Mike before ordering.</p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
               {partsForGuide(guide).map((p) => (
-                <a key={p.handle} href={`https://partsnow.ai/products/${p.handle}`} target="_blank" rel="noopener" className="group/p rounded-lg border border-border/50 p-2 hover:border-primary/40 hover:shadow-sm transition-all bg-card">
+                <a key={p.handle} href={`https://shop.partsnow.ai/products/${p.handle}`} target="_blank" rel="noopener" className="group/p rounded-lg border border-border/50 p-2 hover:border-primary/40 hover:shadow-sm transition-all bg-card">
                   <div className="aspect-square bg-neutral-light rounded mb-1.5 overflow-hidden flex items-center justify-center">
                     {p.img ? (
                       // eslint-disable-next-line @next/next/no-img-element

@@ -121,7 +121,7 @@ export default function ModelDetail({ model }: { model: FlatModel }) {
           <p className="text-[11px] text-muted mt-1 mb-3">Real products from the PartsNow catalog. Confirm fitment with Mike before ordering.</p>
           <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
             {showcase.map((p) => (
-              <a key={p.handle} href={`https://partsnow.ai/products/${p.handle}`} target="_blank" rel="noopener" className="group/p rounded-lg border border-border/50 p-1.5 hover:border-primary/40 hover:shadow-sm transition-all">
+              <a key={p.handle} href={`https://shop.partsnow.ai/products/${p.handle}`} target="_blank" rel="noopener" className="group/p rounded-lg border border-border/50 p-1.5 hover:border-primary/40 hover:shadow-sm transition-all">
                 <div className="aspect-square bg-neutral-light rounded mb-1 overflow-hidden flex items-center justify-center">
                   {p.img ? (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -135,7 +135,7 @@ export default function ModelDetail({ model }: { model: FlatModel }) {
           </div>
           <div className="flex flex-wrap gap-1.5 mt-3">
             {cats.map((c) => (
-              <a key={c} href={`https://partsnow.ai/products?type=${encodeURIComponent(c)}`} target="_blank" rel="noopener" className="text-[11px] font-medium px-2 py-1 rounded-md bg-neutral-light text-foreground hover:bg-primary/10 hover:text-primary transition-colors">{c}</a>
+              <a key={c} href={`https://shop.partsnow.ai/products?type=${encodeURIComponent(c)}`} target="_blank" rel="noopener" className="text-[11px] font-medium px-2 py-1 rounded-md bg-neutral-light text-foreground hover:bg-primary/10 hover:text-primary transition-colors">{c}</a>
             ))}
           </div>
         </div>
