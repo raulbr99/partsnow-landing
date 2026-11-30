@@ -598,7 +598,7 @@ export const TRUCK_STATS = {
 
 /** Catalog deep-link for a given model (the marketplace lives on partsnow.ai). */
 export function partsHref(make: string, model: string): string {
-  return `https://partsnow.ai/products?vehicle=${encodeURIComponent(`${make} ${model}`)}`;
+  return `https://shop.partsnow.ai/products?vehicle=${encodeURIComponent(`${make} ${model}`)}`;
 }
 
 /** A natural-language question to seed Mike's chat for a model. Mike on this

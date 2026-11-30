@@ -10,7 +10,7 @@ export function SiteFooter() {
           <Image className="logo" src="/logo-white.svg" alt="PartsNow.ai" width={120} height={28} />
           <p className="blurb">AI-powered truck and trailer parts. 50,000+ parts from trusted dealers, shipped nationwide. Based in Knoxville, TN.</p>
           <p className="flinks">
-            <Link href="/trucks">US Truck Encyclopedia</Link> · <Link href="/guides">Truck Guides</Link> · <a href="https://partsnow.ai" target="_blank" rel="noopener">Browse the catalogue</a>
+            <Link href="/trucks">US Truck Encyclopedia</Link> · <Link href="/guides">Truck Guides</Link> · <a href="https://shop.partsnow.ai" target="_blank" rel="noopener">Browse the catalogue</a>
           </p>
         </div>
         <div className="fcontact-block">
